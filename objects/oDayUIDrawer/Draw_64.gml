@@ -1,0 +1,1 @@
+draw_text(76, 64, global.current_stage_text);

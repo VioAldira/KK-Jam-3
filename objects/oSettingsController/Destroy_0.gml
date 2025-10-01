@@ -1,0 +1,8 @@
+instance_destroy(oVolumeSlider);
+instance_destroy(oButtonFullscreen);
+instance_destroy(oButtonWindowed);
+instance_destroy(oButtonBack);
+
+instance_activate_object(oButtonresume)
+instance_activate_object(oButtonpausesettings)
+instance_activate_object(oButtonmenuquit)
